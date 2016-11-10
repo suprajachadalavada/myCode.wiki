@@ -13,27 +13,72 @@ With cloud computing, you don’t need to make large upfront investments in hard
 
 Six Advantages and Benefits of Cloud Computing
 
-Trade capital expense for variable expense
-
+**Trade capital expense for variable expense**
 Instead of having to invest heavily in data centers and servers before you know how you’re going to use them, you can only pay when you consume computing resources, and only pay for how much you consume.
-Benefits of the cloud - Benefit from massive economies of scale icon
-Benefit from massive economies of scale
 
+**Benefit from massive economies of scale**
 By using cloud computing, you can achieve a lower variable cost than you can get on your own. Because usage from hundreds of thousands of customers are aggregated in the cloud, providers such as Amazon Web Services can achieve higher economies of scale which translates into lower pay as you go prices.
-Cloud computing benefits - Stop guessing capacity icon
-Stop guessing capacity
 
+**Stop guessing capacity**
 Eliminate guessing on your infrastructure capacity needs. When you make a capacity decision prior to deploying an application, you often either end up sitting on expensive idle resources or dealing with limited capacity. With cloud computing, these problems go away. You can access as much or as little as you need, and scale up and down as required with only a few minutes notice.
-Benefits of cloud computing - Increase speed and agility icon
-Increase speed and agility
 
+**Increase speed and agility**
 In a cloud computing environment, new IT resources are only ever a click away, which means you reduce the time it takes to make those resources available to your developers from weeks to just minutes. This results in a dramatic increase in agility for the organization, since the cost and time it takes to experiment and develop is significantly lower.
-Cloud benefits - Stop spending money on running and maintaining data centers icon
-Stop spending money on running and maintaining data centers
 
+**Stop spending money on running and maintaining data centers**
 Focus on projects that differentiate your business, not the infrastructure. Cloud computing lets you focus on your own customers, rather than on the heavy lifting of racking, stacking and powering servers.
-Benefits of the cloud - Go global in minutes icon
-Go global in minutes
 
+**Go global in minutes**
 Easily deploy your application in multiple regions around the world with just a few clicks. This means you can provide a lower latency and better experience for your customers simply and at minimal cost.
 
+You can use Amazon EC2 to launch as many or as few virtual servers as you need, configure security and networking, and manage storage. Amazon EC2 enables you to scale up or down to handle changes in requirements or spikes in popularity, reducing your need to forecast traffic.
+
+Features of Amazon EC2
+Amazon EC2 provides the following features:
+•
+Virtual computing environments, known as 
+instances
+•
+Preconfigured templates for your instances, known as 
+Amazon Machine Images (AMIs)
+, that
+package the bits you need for your server (including the operating system and additional software)
+•
+Various configurations of CPU, memory, storage, and networking capacity for your instances, known
+as 
+instance types
+•
+Secure login information for your instances using 
+key pairs
+ (AWS stores the public key, and you
+store the private key in a secure place)
+•
+Storage volumes for temporary data that's deleted when you stop or terminate your instance, known
+as 
+instance store volumes
+•
+Persistent storage volumes for your data using Amazon Elastic Block Store (Amazon EBS), known
+as 
+Amazon EBS volumes
+•
+Multiple physical locations for your resources, such as instances and Amazon EBS volumes, known
+as 
+regions
+ and 
+Availability Zones
+•
+A firewall that enables you to specify the protocols, ports, and source IP ranges that can reach your
+instances using 
+security groups
+•
+Static IP addresses for dynamic cloud computing, known as 
+Elastic IP addresses
+•
+Metadata, known as 
+tags
+, that you can create and assign to your Amazon EC2 resources
+•
+Virtual networks you can create that are logically isolated from the rest of the AWS cloud, and that
+you can optionally connect to your own network, known as 
+virtual private clouds
+ (VPCs)
